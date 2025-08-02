@@ -1,0 +1,72 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20250801153431
+Username: DESKTOP-G0M1EAS\HP
+RunAs User: DESKTOP-G0M1EAS\HP
+Configuration Name: 
+Machine: DESKTOP-G0M1EAS (Microsoft Windows NT 10.0.22631.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+Process ID: 23588
+PSVersion: 5.1.22621.5697
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.22621.5697
+BuildVersion: 10.0.22621.5697
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is .\bulkmsg-session-20250801-153431.txt
+PS C:\Users\HP\Downloads\BulkWaMsg(1)\WhatsAppBulkMessenger> $env:NODE_ENV="development"; npx tsx server/index.ts
+
+PS C:\Users\HP\Downloads\BulkWaMsg(1)\WhatsAppBulkMessenger> TerminatingError(): "The pipeline has been stopped."
+>> TerminatingError(): "The pipeline has been stopped."
+>> TerminatingError(): "The pipeline has been stopped."
+PS C:\Users\HP\Downloads\BulkWaMsg(1)\WhatsAppBulkMessenger> Compress-Archive -Path "C:\Users\HP\Downloads\BulkWaMsg(1)\WhatsAppBulkMessenger" -DestinationPath "C:\Users\HP\Downloads\BulkWaMsg_Backup.zip"
+ZipArchiveHelper : The process cannot access the file 
+'C:\Users\HP\Downloads\BulkWaMsg(1)\WhatsAppBulkMessenger\bulkmsg-session-20250801-153431.txt' because it is being used 
+by another process.
+At 
+C:\Windows\system32\WindowsPowerShell\v1.0\Modules\Microsoft.PowerShell.Archive\Microsoft.PowerShell.Archive.psm1:697 
+char:30
++ ... sArchived = ZipArchiveHelper $subDirFiles.ToArray() $destinationPath  ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\HP\Dow...0801-153431.txt:String) [Write-Error], IOException
+    + FullyQualifiedErrorId : CompressArchiveUnauthorizedAccessError,ZipArchiveHelper
+ZipArchiveHelper : The process cannot access the file
+'C:\Users\HP\Downloads\BulkWaMsg(1)\WhatsAppBulkMessenger\bulkmsg-session-20250801-153431.txt' because it is being
+used by another process.
+At
+C:\Windows\system32\WindowsPowerShell\v1.0\Modules\Microsoft.PowerShell.Archive\Microsoft.PowerShell.Archive.psm1:697
+char:30
++ ... sArchived = ZipArchiveHelper $subDirFiles.ToArray() $destinationPath  ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\HP\Dow...0801-153431.txt:String) [Write-Error], IOException
+    + FullyQualifiedErrorId : CompressArchiveUnauthorizedAccessError,ZipArchiveHelper
+
+PS C:\Users\HP\Downloads\BulkWaMsg(1)\WhatsAppBulkMessenger> TerminatingError(New-Object): "Exception calling ".ctor" with "1" argument(s): "Stream was not readable.""
+PS C:\Users\HP\Downloads\BulkWaMsg(1)\WhatsAppBulkMessenger> TerminatingError(New-Object): "Exception calling ".ctor" with "1" argument(s): "Stream was not readable.""
+>> TerminatingError(New-Object): "Exception calling ".ctor" with "1" argument(s): "Stream was not readable.""
+>> TerminatingError(New-Object): "Exception calling ".ctor" with "1" argument(s): "Stream was not readable.""
+New-Object : Exception calling ".ctor" with "1" argument(s): "Stream was not readable."
+At 
+C:\Windows\system32\WindowsPowerShell\v1.0\Modules\Microsoft.PowerShell.Archive\Microsoft.PowerShell.Archive.psm1:808 
+char:38
++ ...     $srcStream = New-Object System.IO.BinaryReader $currentFileStream
++                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidOperation: (:) [New-Object], MethodInvocationException
+    + FullyQualifiedErrorId : ConstructorInvokedThrowException,Microsoft.PowerShell.Commands.NewObjectCommand
+New-Object : Exception calling ".ctor" with "1" argument(s): "Stream was not readable."
+At
+C:\Windows\system32\WindowsPowerShell\v1.0\Modules\Microsoft.PowerShell.Archive\Microsoft.PowerShell.Archive.psm1:808
+char:38
++ ...     $srcStream = New-Object System.IO.BinaryReader $currentFileStream
++                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidOperation: (:) [New-Object], MethodInvocationException
+    + FullyQualifiedErrorId : ConstructorInvokedThrowException,Microsoft.PowerShell.Commands.NewObjectCommand
+
+PS C:\Users\HP\Downloads\BulkWaMsg(1)\WhatsAppBulkMessenger> Stop-Transcript
+**********************
+Windows PowerShell transcript end
+End time: 20250801154043
+**********************

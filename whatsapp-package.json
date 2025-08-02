@@ -1,0 +1,32 @@
+{
+  "name": "whatsapp-bulk-messaging-api",
+  "version": "1.0.0",
+  "description": "WhatsApp Bulk Messaging SaaS Backend using whatsapp-web.js",
+  "main": "whatsapp-backend.js",
+  "scripts": {
+    "start": "node whatsapp-backend.js",
+    "dev": "nodemon whatsapp-backend.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "whatsapp",
+    "bulk-messaging",
+    "nodejs",
+    "express",
+    "saas",
+    "api"
+  ],
+  "author": "WhatsApp Bulk Messaging API",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "whatsapp-web.js": "^1.23.0",
+    "qrcode": "^1.5.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
